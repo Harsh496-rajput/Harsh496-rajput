@@ -1,39 +1,192 @@
-# 💫 About Me:
-Hi, I’m Harsh 👋<br>🎓 B.Tech Computer Science & Engineering student<br>💻 Passionate about coding, technology & DevOps and cloud computing 🔐<br>🚀 Always curious to learn new skills and upgrade myself<br>📚 Balancing college life, exams, and self-growth<br>🎮 Tech lover who enjoys exploring gadgets & gaming sometimes<br>🔥 Dreaming big, working hard, and staying focused on the future
 
+<div align="center">
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/harshrajput0525_17561) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Harsh Rajput) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/its_harsh.rajput) [![LinkedIn]](https://www.linkedin.com/in/harsh-rajput-54795730b/) [![email] harsh.rajrajput121@gmail.com
+<img src="./banner.png" width="100%" alt="Harsh Raj Cyberpunk Banner"/>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Harsh496-rajput&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Harsh496-rajput&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh496-rajput&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF003C&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Cloud+%26+DevOps+Enthusiast;Building+Real+World+Projects;Code.+Deploy.+Automate.+Scale."/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Harsh496-rajput&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<a href="https://harsh-raj-portfolio-five.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=FF003C"/>
+</a>
+<a href="https://www.linkedin.com/in/harsh-rajput-54795730b/">
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0077B5"/>
+</a>
+<a href="https://x.com/its_Harsh22">
+<img src="https://img.shields.io/badge/Twitter-0D1117?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+<a href="https://github.com/Harsh496-rajput">
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FF003C"/>
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Harsh496-rajput&color=ff003c&style=flat-square&label=PROFILE+VIEWS"/>
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Harsh496-rajput&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->## Hi there 👋
 
-<!--
-**Harsh496-rajput/Harsh496-rajput** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## ⌘ SYSTEM / DEVELOPER PROFILE
 
-Here are some ideas to get you started:
+<img align="right" width="43%" src="./workstation.png"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```bash
+$ whoami
+> HARSH RAJ
+
+$ developer --status
+> Full Stack Developer
+> Cloud & DevOps Enthusiast
+> B.Tech CSE
+
+$ availability
+> Open to opportunities
+```
+
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF88?style=for-the-badge&logo=linux&logoColor=white"/>
+
+<br clear="all"/>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/DEVELOP-FF003C?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/DEPLOY-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/AUTOMATE-FF003C?style=for-the-badge&logo=githubactions&logoColor=white"/>
+
+</div>
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:08090e,50:ff003c,100:08090e&height=3"/>
+
+</div>
+
+
+## ⚔️ 02 / TECHNOLOGY ARSENAL
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&perline=3&theme=dark"/>
+
+</td>
+<td align="center" width="33%">
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,supabase,mysql&perline=3&theme=dark"/>
+
+</td>
+<td align="center" width="33%">
+
+### Cloud & Tools
+
+<img src="https://skillicons.dev/icons?i=aws,linux,git,github,vscode,vercel&perline=3&theme=dark"/>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 📊 03 / GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harsh496-rajput&show_icons=true&theme=radical&bg_color=08090E&title_color=FF003C&icon_color=FF003C&border_color=780C30"/>
+
+<img width="49%" src="https://streak-stats.demolab.com?user=Harsh496-rajput&theme=radical&background=08090E&border=780C30&ring=FF003C&fire=FF003C&currStreakLabel=FF003C"/>
+
+<br/>
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh496-rajput&layout=compact&theme=radical&bg_color=08090E&title_color=FF003C&border_color=780C30"/>
+
+</div>
+
+---
+
+## 📈 04 / ACTIVITY GRAPH
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh496-rajput&theme=redical&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+## 🐍 05 / CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/Harsh496-rajput/Harsh496-rajput/output/github-snake.svg"/>
+
+</div>
+
+---
+
+## 🚀 06 / FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### EduSync
+
+<img width="65" src="https://skillicons.dev/icons?i=react"/>
+
+Student Timetable & Class Notification System.
+
+</td>
+<td width="33%" align="center">
+
+### AI Platform
+
+<img width="65" src="https://skillicons.dev/icons?i=nodejs"/>
+
+AI-powered chat application.
+
+</td>
+<td width="33%" align="center">
+
+### Portfolio
+
+<img width="65" src="https://skillicons.dev/icons?i=vercel"/>
+
+Personal developer portfolio.
+
+[Live Website](https://harsh-raj-portfolio-five.vercel.app/)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/Harsh496-rajput?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-FF003C?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img width="65" src="https://skillicons.dev/icons?i=github"/>
+
+### BUILD TODAY. INNOVATE TOMORROW.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08090e,50:780c30,100:ff003c&height=100&section=footer"/>
+
+</div>
