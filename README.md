@@ -7,7 +7,7 @@
 
 <br/>
 
-<a href="https://www.harshrajportfolio.in">">
+<a href="https://www.harshrajportfolio.in">
 <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=FF003C"/>
 </a>
 <a href="https://www.linkedin.com/in/harsh-rajput-54795730b/">
