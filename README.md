@@ -129,6 +129,19 @@ $ availability
 
 ---
 
+---
+
+## 🐍 05 / CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/Harsh496-rajput/Harsh496-rajput/output/github-snake.svg" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+
 
 
 ## 🚀 06 / FEATURED PROJECTS
