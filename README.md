@@ -115,26 +115,21 @@ $ availability
 
 ---
 
-## 📈 04 / ACTIVITY GRAPH
+---
+
+
+## 🏆 04 / GITHUB TROPHIES
 
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh496-rajput&theme=redical&area=true&hide_border=true"/>
-
+<img width="100%" src="https://gitshine.com/trophy?username=Harsh496-rajput&theme=radical&column=6"/>
 </div>
 
 ---
 
-## 🐍 05 / CONTRIBUTION SNAKE
+## 🚀 06 / FEATURED PROJECTS
 
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/Harsh496-rajput/Harsh496-rajput/output/github-snake.svg"/>
 
 </div>
-
----
-
 ## 🚀 06 / FEATURED PROJECTS
 
 <table>
