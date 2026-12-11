@@ -118,13 +118,18 @@ $ availability
 ---
 
 
-## 🏆 04 / GITHUB TROPHIES
+
+## ⌘ 04 / DEVELOPER MISSION CONTROL
 
 <div align="center">
-<img width="100%" src="https://gitshine.com/trophy?username=Harsh496-rajput&theme=radical&column=6"/>
+
+<img width="100%" src="./mission-control.png" alt="Developer Mission Control"/>
+
 </div>
 
 ---
+
+
 
 ## 🚀 06 / FEATURED PROJECTS
 
