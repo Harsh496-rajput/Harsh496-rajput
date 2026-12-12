@@ -46,7 +46,7 @@ $ availability
 > Open to opportunities
 ```
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF88?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-FF003C?style=for-the-badge&logo=linux&logoColor=white"/>
 
 <br clear="all"/>
 
@@ -99,7 +99,25 @@ $ availability
 
 ---
 
+<div align="center">
+
+<img width="100%" src="./assets/red-universe.svg" alt="Animated technology universe"/>
+
+<img width="100%" src="./assets/red-city.svg" alt="Animated developer cyber city"/>
+
+<img src="https://img.shields.io/badge/FULL_STACK-DEVELOPMENT-b91c38?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/REST-API-780c30?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CLOUD-DEVOPS-b91c38?style=for-the-badge"/>
+
+<img width="100%" src="./assets/red-network.svg" alt="Animated neural network"/>
+
+</div>
+
+---
+
 ## 📊 03 / GITHUB ANALYTICS
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh496-rajput&bg_color=08090e&color=ff718a&line=ff003c&point=ffffff&area=true&area_color=780c30&hide_border=true" alt="Live contribution activity"/>
 
 <div align="center">
 
@@ -115,8 +133,6 @@ $ availability
 
 ---
 
----
-
 
 
 ## ⌘ 04 / DEVELOPER MISSION CONTROL
@@ -126,8 +142,6 @@ $ availability
 <img width="100%" src="./mission-control.png" alt="Developer Mission Control"/>
 
 </div>
-
----
 
 ---
 
@@ -144,10 +158,6 @@ $ availability
 
 
 
-## 🚀 06 / FEATURED PROJECTS
-
-
-</div>
 ## 🚀 06 / FEATURED PROJECTS
 
 <table>
@@ -178,7 +188,7 @@ AI-powered chat application.
 
 Personal developer portfolio.
 
-[Live Website](https://harsh-raj-portfolio-five.vercel.app/)
+[Live Website](https://www.harshrajportfolio.in/)
 
 </td>
 </tr>
