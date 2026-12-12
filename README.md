@@ -1,76 +1,63 @@
 <div align="center">
 
-<img width="100%" src="./assets/obsidian-header.svg" alt="Harsh Raj — independent developer"/>
+<img width="100%" src="./assets/city-night.svg" alt="Harsh Raj — animated isometric GitHub city"/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-d9b879?style=for-the-badge&logo=vercel&logoColor=151619)](https://www.harshrajportfolio.in/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-242424?style=for-the-badge&logo=linkedin&logoColor=d9b879)](https://www.linkedin.com/in/harsh-rajput-54795730b/) [![X](https://img.shields.io/badge/X-242424?style=for-the-badge&logo=x&logoColor=d9b879)](https://x.com/its_Harsh22)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-14294b?style=for-the-badge&logo=vercel&logoColor=ffba69)](https://www.harshrajportfolio.in/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-14294b?style=for-the-badge&logo=linkedin&logoColor=75baff)](https://www.linkedin.com/in/harsh-rajput-54795730b/) [![X](https://img.shields.io/badge/X-14294b?style=for-the-badge&logo=x&logoColor=white)](https://x.com/its_Harsh22)
 
-<img src="https://komarev.com/ghpvc/?username=Harsh496-rajput&color=b9975b&style=flat-square&label=PROFILE+VIEWS" alt="Profile views"/>
+![Profile views](https://komarev.com/ghpvc/?username=Harsh496-rajput&color=405b89&style=flat-square)
 
 </div>
 
-## 01 / Inside my workspace
+## 02 / Developer headquarters
 
-<img width="100%" src="./assets/obsidian-workspace.svg" alt="TypeScript developer profile in a syntax-highlighted editor"/>
+<img width="100%" src="./assets/city-terminal.svg" alt="Isometric developer workstation with syntax-highlighted TypeScript"/>
 
-## 02 / Engineering toolkit
+## 03 / Technology district
+
+<img width="100%" src="./assets/city-tech.svg" alt="Isometric technology towers"/>
 
 <div align="center">
-
-| Interface | Services & data | Infrastructure |
-| :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&perline=3"/> | <img src="https://skillicons.dev/icons?i=nodejs,express,python,supabase,mysql&perline=3"/> | <img src="https://skillicons.dev/icons?i=aws,linux,git,github,vercel,vscode&perline=3"/> |
-
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,python,supabase,mysql,aws,linux,git,github,vscode,vercel&perline=8"/>
 </div>
 
-<img width="100%" src="./assets/obsidian-architecture.svg" alt="Animated architecture from interface to deployment"/>
+## 04 / Product district
 
-## 03 / Product studio
+<img width="100%" src="./assets/city-products.svg" alt="Taviro AI, EduSync and portfolio project towers"/>
 
-<img width="100%" src="./assets/obsidian-projects.svg" alt="Selected projects: EduSync, HRIVEX AI and portfolio"/>
-
-| Project | Explore |
+| Project | Description |
 | :--- | :--- |
-| EduSync | [Repositories](https://github.com/Harsh496-rajput?tab=repositories) |
-| HRIVEX AI | [Live application](https://hrivex-ai.vercel.app/) |
-| Portfolio | [Live website](https://www.harshrajportfolio.in/) |
+| **Taviro AI** | Personal AI chat application |
+| **EduSync** | Student timetable and class notification system |
+| **Portfolio** | [Personal developer website](https://www.harshrajportfolio.in/) |
 
-## 04 / Engineering activity
+## 05 / Cloud transit
+
+<img width="100%" src="./assets/city-transit.svg" alt="Animated data flow between isometric application and cloud infrastructure"/>
+
+## 06 / GitHub activity center
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harsh496-rajput&show_icons=true&bg_color=151619&title_color=d9b879&text_color=e9e5dc&icon_color=d9b879&border_color=50483a" alt="GitHub statistics"/>
-<img width="49%" src="https://streak-stats.demolab.com?user=Harsh496-rajput&background=151619&border=50483a&stroke=50483a&ring=d9b879&fire=d9b879&currStreakNum=e9e5dc&sideNums=e9e5dc&currStreakLabel=d9b879&sideLabels=e9e5dc&dates=a7a39b" alt="Contribution streak"/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh496-rajput&layout=compact&bg_color=151619&title_color=d9b879&text_color=e9e5dc&border_color=50483a" alt="Most used languages"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh496-rajput&bg_color=151619&color=d9b879&line=d9b879&point=e9e5dc&area=true&area_color=50483a&hide_border=true" alt="Contribution activity graph"/>
-
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harsh496-rajput&show_icons=true&bg_color=10182e&title_color=ffba69&text_color=dceaff&icon_color=75baff&border_color=405b89"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=Harsh496-rajput&background=10182e&border=405b89&ring=ffba69&fire=ffba69&currStreakNum=dceaff&sideNums=dceaff&currStreakLabel=ffba69&sideLabels=dceaff&dates=9acbff"/>
+<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh496-rajput&layout=compact&bg_color=10182e&title_color=ffba69&text_color=dceaff&border_color=405b89"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh496-rajput&bg_color=10182e&color=9acbff&line=75baff&point=ffba69&area=true&area_color=405b89&hide_border=true"/>
+<img width="100%" src="https://raw.githubusercontent.com/Harsh496-rajput/Harsh496-rajput/output/github-snake.svg" alt="Contribution snake"/>
 </div>
 
-## 05 / Contribution playground
+## 07 / Engineering academy
 
-<div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/Harsh496-rajput/Harsh496-rajput/output/github-snake.svg" alt="Animated contribution snake"/>
-</div>
+<img width="100%" src="./assets/city-academy.svg" alt="Isometric learning district"/>
 
-## 06 / Learning & credentials
+![AWS Academy](https://img.shields.io/badge/AWS_Academy-Cloud_Foundations-14294b?style=for-the-badge&logo=amazonwebservices&logoColor=ffba69)
 
-| Area | Focus |
-| :--- | :--- |
-| Cloud | AWS Cloud Foundations |
-| Infrastructure | Linux, deployment and DevOps fundamentals |
-| Engineering | Full stack applications and problem solving |
+## 08 / The next frontier
 
-![AWS Academy](https://img.shields.io/badge/AWS_Academy-Cloud_Foundations-d9b879?style=flat-square&logo=amazonwebservices&logoColor=white)
-
-## 07 / Let's build something
+<img width="100%" src="./assets/city-finale.svg" alt="Isometric future development district"/>
 
 <div align="center">
 
-**Open to internships, collaboration and developer opportunities.**
+**Open to internships and collaboration.**
 
-[Explore my portfolio](https://www.harshrajportfolio.in/) · [Connect on LinkedIn](https://www.linkedin.com/in/harsh-rajput-54795730b/) · [Browse repositories](https://github.com/Harsh496-rajput?tab=repositories)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:151619,100:9c8050&height=90&section=footer" alt="Footer"/>
+[Explore my work](https://github.com/Harsh496-rajput?tab=repositories) · [Visit my portfolio](https://www.harshrajportfolio.in/)
 
 </div>
