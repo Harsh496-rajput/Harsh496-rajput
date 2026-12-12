@@ -1,14 +1,14 @@
 
 <div align="center">
 
-<img src="./banner.png" width="100%" alt="Harsh Raj Cyberpunk Banner"/>
+<img src="./assets/aurora-header.svg" width="100%" alt="Harsh Raj Aurora Banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF003C&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Cloud+%26+DevOps+Enthusiast;Building+Real+World+Projects;Code.+Deploy.+Automate.+Scale."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6ee7d8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Cloud+%26+DevOps+Enthusiast;Building+Real+World+Projects;Code.+Deploy.+Automate.+Scale."/>
 
 <br/>
 
 <a href="https://www.harshrajportfolio.in">
-<img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=FF003C"/>
+<img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=6ee7d8"/>
 </a>
 <a href="https://www.linkedin.com/in/harsh-rajput-54795730b/">
 <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0077B5"/>
@@ -17,55 +17,38 @@
 <img src="https://img.shields.io/badge/Twitter-0D1117?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
 <a href="https://github.com/Harsh496-rajput">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FF003C"/>
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=6ee7d8"/>
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Harsh496-rajput&color=ff003c&style=flat-square&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=Harsh496-rajput&color=6ee7d8&style=flat-square&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
 
-## ⌘ SYSTEM / DEVELOPER PROFILE
+## 01 / Developer workspace
 
-<img align="right" width="43%" src="./workstation.png"/>
-
-```bash
-$ whoami
-> HARSH RAJ
-
-$ developer --status
-> Full Stack Developer
-> Cloud & DevOps Enthusiast
-> B.Tech CSE
-
-$ availability
-> Open to opportunities
-```
-
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-FF003C?style=for-the-badge&logo=linux&logoColor=white"/>
-
-<br clear="all"/>
+<img width="100%" src="./assets/vscode-profile.svg" alt="VS Code developer profile with TypeScript syntax highlighting"/>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/DEVELOP-FF003C?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/DEVELOP-6ee7d8?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 <img src="https://img.shields.io/badge/DEPLOY-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/AUTOMATE-FF003C?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/AUTOMATE-6ee7d8?style=for-the-badge&logo=githubactions&logoColor=white"/>
 
 </div>
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:08090e,50:ff003c,100:08090e&height=3"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1220,50:6ee7d8,100:0b1220&height=3"/>
 
 </div>
 
 
-## ⚔️ 02 / TECHNOLOGY ARSENAL
+## 02 / Technology ecosystem
 
 <div align="center">
 
@@ -105,29 +88,28 @@ $ availability
 
 <img width="100%" src="./assets/red-city.svg" alt="Animated developer cyber city"/>
 
-<img src="https://img.shields.io/badge/FULL_STACK-DEVELOPMENT-b91c38?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/REST-API-780c30?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CLOUD-DEVOPS-b91c38?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FULL_STACK-DEVELOPMENT-164e63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/REST-API-315263?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CLOUD-DEVOPS-164e63?style=for-the-badge"/>
 
-<img width="100%" src="./assets/red-network.svg" alt="Animated neural network"/>
 
 </div>
 
 ---
 
-## 📊 03 / GITHUB ANALYTICS
+## 03 / GitHub analytics
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh496-rajput&bg_color=08090e&color=ff718a&line=ff003c&point=ffffff&area=true&area_color=780c30&hide_border=true" alt="Live contribution activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh496-rajput&bg_color=0b1220&color=a5e8ef&line=6ee7d8&point=ffffff&area=true&area_color=315263&hide_border=true" alt="Live contribution activity"/>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harsh496-rajput&show_icons=true&theme=radical&bg_color=08090E&title_color=FF003C&icon_color=FF003C&border_color=780C30"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harsh496-rajput&show_icons=true&theme=github_dark&bg_color=0b1220&title_color=6ee7d8&icon_color=6ee7d8&border_color=315263"/>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=Harsh496-rajput&theme=radical&background=08090E&border=780C30&ring=FF003C&fire=FF003C&currStreakLabel=FF003C"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=Harsh496-rajput&theme=github_dark&background=0b1220&border=315263&ring=6ee7d8&fire=6ee7d8&currStreakLabel=6ee7d8"/>
 
 <br/>
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh496-rajput&layout=compact&theme=radical&bg_color=08090E&title_color=FF003C&border_color=780C30"/>
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh496-rajput&layout=compact&theme=github_dark&bg_color=0b1220&title_color=6ee7d8&border_color=315263"/>
 
 </div>
 
@@ -135,11 +117,11 @@ $ availability
 
 
 
-## ⌘ 04 / DEVELOPER MISSION CONTROL
+## 04 / Intelligence in motion
 
 <div align="center">
 
-<img width="100%" src="./mission-control.png" alt="Developer Mission Control"/>
+<img width="100%" src="./assets/red-network.svg" alt="Connected developer systems"/>
 
 </div>
 
@@ -197,7 +179,7 @@ Personal developer portfolio.
 <div align="center">
 
 <a href="https://github.com/Harsh496-rajput?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-FF003C?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-6ee7d8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -210,6 +192,6 @@ Personal developer portfolio.
 
 ### BUILD TODAY. INNOVATE TOMORROW.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08090e,50:780c30,100:ff003c&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:315263,100:6ee7d8&height=100&section=footer"/>
 
 </div>
