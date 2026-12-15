@@ -6,6 +6,10 @@
 
 <img width="100%" src="./assets/orbit-v2-2.svg" alt="Developer terminal — full-stack and cloud learning"/>
 
+<img width="100%" src="./assets/a_detailed_neon_3d_isometric_developer_city_git.png" alt="3D Developer City concept illustration with sample statistics"/>
+
+<sub>Developer City concept — illustrated statistics are sample values, not live GitHub metrics.</sub>
+
 <img width="100%" src="./assets/orbit-v2-3.svg" alt="Animated orbital technology stack"/>
 
 <img width="100%" src="./assets/orbit-v2-4.svg" alt="Sequential project showcase"/>
