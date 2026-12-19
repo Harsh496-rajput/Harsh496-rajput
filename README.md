@@ -24,3 +24,6 @@ I build web applications with a focus on usability, maintainable code and practi
 
 AWS Academy Cloud Foundations · B.Tech in Computer Science & Engineering
 
+## GitHub Streak
+
+![Harsh Raj’s current and longest GitHub contribution streaks](https://streak-stats.demolab.com/?user=Harsh496-rajput&theme=github-dark-blue)
