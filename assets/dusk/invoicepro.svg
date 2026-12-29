@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="116" viewBox="0 0 420 116" role="img" aria-labelledby="project description">
+<title id="project">InvoicePro</title>
+<desc id="description">Invoice drafts with GST. Open the repository.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.name{font-size:26px;font-weight:700;letter-spacing:-.75px;fill:#f6f6ff}
+.detail{font-size:18px;fill:#c8cbdf}
+.small{display:none}
+@media (max-width:280px){
+.wide{display:none}
+.small{display:inline}
+.name{font-size:38px;letter-spacing:-1px}
+}
+</style>
+<defs>
+<linearGradient id="panel" x2="100%" y2="45%">
+<stop stop-color="#171935"/><stop offset="1" stop-color="#0d1124"/>
+</linearGradient>
+<linearGradient id="edge" x1=".1" x2=".8" y1=".1" y2=".95">
+<stop stop-color="#ffda92"/><stop offset="1" stop-color="#f39a45"/>
+</linearGradient>
+<linearGradient id="wash" x2="0" y2="1">
+<stop stop-color="#ffda92" stop-opacity=".28"/><stop offset="1" stop-color="#f39a45" stop-opacity=".04"/>
+</linearGradient>
+<radialGradient id="glow" cx="0" cy=".45" r=".8" gradientTransform="matrix(.46 0 0 1.95 0 -.37)">
+<stop stop-color="#f39a45" stop-opacity=".21"/><stop offset="1" stop-color="#f39a45" stop-opacity="0"/>
+</radialGradient>
+<g id="icon" stroke-linecap="round" stroke-linejoin="round" fill="none">
+ <path d="M11 56V9Q11 4 16 4H44Q49 4 49 9V56L40 50 30 56 20 50Z" fill="url(#wash)" stroke="url(#edge)" stroke-width="3.2"/>
+ <path d="M22 16h17m-17 7h17M24 16h3c10 0 10 14-1 14h-3l12 12" stroke="#ffe4ac" stroke-width="3.1"/>
+</g>
+</defs>
+<rect width="420" height="116" rx="17" fill="url(#panel)"/>
+<rect x=".75" y=".75" width="418.5" height="114.5" rx="16.25" stroke="#343855" stroke-width="1.5" fill="url(#glow)"/>
+<g class="wide">
+<use href="#icon" transform="translate(22 30) scale(.92)"/>
+<text x="99" y="52" class="name">InvoicePro</text>
+<text x="99" y="81" class="detail">Invoice drafts with GST</text>
+<path d="M383 38l14-14m-13 0h13v13" fill="none" stroke="#ffda92" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="small">
+<use href="#icon" transform="translate(22 27)"/>
+<text x="104" y="71" class="name">InvoicePro</text>
+</g>
+</svg>

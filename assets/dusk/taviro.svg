@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="116" viewBox="0 0 420 116" role="img" aria-labelledby="project description">
+<title id="project">Taviro AI</title>
+<desc id="description">Chat with text and images. Open the repository.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.name{font-size:26px;font-weight:700;letter-spacing:-.75px;fill:#f6f6ff}
+.detail{font-size:18px;fill:#c8cbdf}
+.small{display:none}
+@media (max-width:280px){
+.wide{display:none}
+.small{display:inline}
+.name{font-size:38px;letter-spacing:-1px}
+}
+</style>
+<defs>
+<linearGradient id="panel" x2="100%" y2="45%">
+<stop stop-color="#171935"/><stop offset="1" stop-color="#0d1124"/>
+</linearGradient>
+<linearGradient id="edge" x1=".1" x2=".8" y1=".1" y2=".95">
+<stop stop-color="#90d9ff"/><stop offset="1" stop-color="#4786ff"/>
+</linearGradient>
+<linearGradient id="wash" x2="0" y2="1">
+<stop stop-color="#90d9ff" stop-opacity=".28"/><stop offset="1" stop-color="#4786ff" stop-opacity=".04"/>
+</linearGradient>
+<radialGradient id="glow" cx="0" cy=".45" r=".8" gradientTransform="matrix(.46 0 0 1.95 0 -.37)">
+<stop stop-color="#4786ff" stop-opacity=".21"/><stop offset="1" stop-color="#4786ff" stop-opacity="0"/>
+</radialGradient>
+<g id="icon" stroke-linecap="round" stroke-linejoin="round" fill="none">
+ <path d="M28 4Q31 26 53 29Q31 32 28 55Q25 32 3 29Q25 26 28 4Z" fill="url(#edge)"/>
+ <path d="M48 1Q49 10 58 11Q49 12 48 21Q47 12 38 11Q47 10 48 1ZM9 40Q10 47 17 48Q10 49 9 56Q8 49 1 48Q8 47 9 40Z" fill="#dcf6ff"/>
+</g>
+</defs>
+<rect width="420" height="116" rx="17" fill="url(#panel)"/>
+<rect x=".75" y=".75" width="418.5" height="114.5" rx="16.25" stroke="#343855" stroke-width="1.5" fill="url(#glow)"/>
+<g class="wide">
+<use href="#icon" transform="translate(22 30) scale(.92)"/>
+<text x="99" y="52" class="name">Taviro AI</text>
+<text x="99" y="81" class="detail">Chat with text and images</text>
+<path d="M383 38l14-14m-13 0h13v13" fill="none" stroke="#90d9ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="small">
+<use href="#icon" transform="translate(22 27)"/>
+<text x="104" y="71" class="name">Taviro AI</text>
+</g>
+</svg>

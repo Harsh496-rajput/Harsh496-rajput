@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="116" viewBox="0 0 420 116" role="img" aria-labelledby="project description">
+<title id="project">DataViz Studio</title>
+<desc id="description">CSV charts and PDF analysis. Open the repository.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.name{font-size:26px;font-weight:700;letter-spacing:-.75px;fill:#f6f6ff}
+.detail{font-size:18px;fill:#c8cbdf}
+.small{display:none}
+@media (max-width:280px){
+.wide{display:none}
+.small{display:inline}
+.name{font-size:38px;letter-spacing:-1px}
+}
+</style>
+<defs>
+<linearGradient id="panel" x2="100%" y2="45%">
+<stop stop-color="#171935"/><stop offset="1" stop-color="#0d1124"/>
+</linearGradient>
+<linearGradient id="edge" x1=".1" x2=".8" y1=".1" y2=".95">
+<stop stop-color="#fe9cd6"/><stop offset="1" stop-color="#bd50c9"/>
+</linearGradient>
+<linearGradient id="wash" x2="0" y2="1">
+<stop stop-color="#fe9cd6" stop-opacity=".28"/><stop offset="1" stop-color="#bd50c9" stop-opacity=".04"/>
+</linearGradient>
+<radialGradient id="glow" cx="0" cy=".45" r=".8" gradientTransform="matrix(.46 0 0 1.95 0 -.37)">
+<stop stop-color="#bd50c9" stop-opacity=".21"/><stop offset="1" stop-color="#bd50c9" stop-opacity="0"/>
+</radialGradient>
+<g id="icon" stroke-linecap="round" stroke-linejoin="round" fill="none">
+ <g fill="url(#edge)"><rect x="5" y="31" width="10" height="22" rx="4"/><rect x="19" y="16" width="10" height="37" rx="4"/><rect x="33" y="24" width="10" height="29" rx="4"/><rect x="47" y="5" width="10" height="48" rx="4"/></g>
+</g>
+</defs>
+<rect width="420" height="116" rx="17" fill="url(#panel)"/>
+<rect x=".75" y=".75" width="418.5" height="114.5" rx="16.25" stroke="#343855" stroke-width="1.5" fill="url(#glow)"/>
+<g class="wide">
+<use href="#icon" transform="translate(22 30) scale(.92)"/>
+<text x="99" y="52" class="name">DataViz Studio</text>
+<text x="99" y="81" class="detail">CSV charts and PDF analysis</text>
+<path d="M383 38l14-14m-13 0h13v13" fill="none" stroke="#fe9cd6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="small">
+<use href="#icon" transform="translate(22 27)"/>
+<text x="104" y="71" class="name">DataViz Studio</text>
+</g>
+</svg>
