@@ -16,6 +16,10 @@ I build web apps, developer tools and AI assistants. I'm currently learning Dock
 
 **[EduSync](https://github.com/Harsh496-rajput/Edusync)** — Check your college timetable, class changes and assignment deadlines in one place.
 
+**[RoundOne](https://github.com/Harsh496-rajput/RoundOne)** — Practice technical interviews with voice sessions, timed coding rounds and progress analytics.
+
+**[RaahSaarthi](https://github.com/Harsh496-rajput/RaahSaarthi)** — Find Indian public service centres by PIN code and explore bilingual application guides.
+
 ## Tech stack
 
 **Frontend** · React, Next.js, TypeScript and Tailwind CSS<br>
