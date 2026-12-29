@@ -8,28 +8,18 @@ I build web apps, developer tools and AI assistants. I'm currently learning Dock
 
 ## Selected projects
 
-### [BugTrace](https://github.com/Harsh496-rajput/bugtrace)
+**[BugTrace](https://github.com/Harsh496-rajput/bugtrace)** — Track JavaScript errors, inspect stack traces and get notified when a fixed bug returns.
 
-Track JavaScript errors, inspect stack traces and get notified when a fixed bug returns.
+**[Taviro AI](https://github.com/Harsh496-rajput/taviro-ai)** — Ask questions about images and pick up earlier conversations from your chat history.
 
-### [Taviro AI](https://github.com/Harsh496-rajput/taviro-ai)
+**[RIVA](https://github.com/Harsh496-rajput/RIVA-AI-Assistant)** — Open apps and control your Windows PC with voice commands in English or Hinglish.
 
-Ask questions about images and pick up earlier conversations from your chat history.
-
-### [RIVA](https://github.com/Harsh496-rajput/RIVA-AI-Assistant)
-
-Open apps and control your Windows PC with voice commands in English or Hinglish.
-
-### [EduSync](https://github.com/Harsh496-rajput/Edusync)
-
-Check your college timetable, class changes and assignment deadlines in one place.
+**[EduSync](https://github.com/Harsh496-rajput/Edusync)** — Check your college timetable, class changes and assignment deadlines in one place.
 
 ## Tech stack
 
-**Frontend** · React, Next.js, TypeScript and Tailwind CSS
-
-**Backend** · Node.js, Express, PostgreSQL and Supabase
-
+**Frontend** · React, Next.js, TypeScript and Tailwind CSS<br>
+**Backend** · Node.js, Express, PostgreSQL and Supabase<br>
 **Tools** · Git, GitHub, Linux and Vercel
 
 ## GitHub streak
